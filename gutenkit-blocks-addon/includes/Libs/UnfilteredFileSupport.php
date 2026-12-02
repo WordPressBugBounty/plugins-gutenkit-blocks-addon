@@ -246,6 +246,7 @@ class UnfilteredFileSupport {
 		$dirty = preg_replace( '/<script(.*?)>(.*?)<\/script>/is', '', $dirty ); // remove <script>....</script> tags
 		$allowed_html = wp_parse_args(Utils::svg_allowed_html(), wp_kses_allowed_html( 'post' ));
 		$clean = wp_kses( $dirty, $allowed_html );
+		$clean = $this->restore_svg_attribute_case( $clean );
 
 		// Minify the SVG
 		$clean = preg_replace('/>\s+</', '><', $clean);
@@ -268,6 +269,30 @@ class UnfilteredFileSupport {
 		$wp_filesystem->put_contents( $file, $clean );
 
 		return true;
+	}
+
+	/**
+	 * Restores the case of the camelCase SVG attributes.
+	 *
+	 * Since WordPress 7.0 wp_kses() reads attributes with the HTML API and converts them to lowercase, which breaks the SVG. This function restores the case of the camelCase attributes.
+	 *
+	 * @param string $svg Sanitized SVG.
+	 * @return string SVG with the attribute names restored.
+	 */
+	private function restore_svg_attribute_case( $svg ) {
+		$attributes = array( 'viewBox', 'preserveAspectRatio', 'gradientUnits', 'gradientTransform' );
+
+		return preg_replace_callback(
+			'/<[a-zA-Z][^>]*>/',
+			function ( $tag ) use ( $attributes ) {
+				foreach ( $attributes as $name ) {
+					$tag[0] = preg_replace( '/(\s)' . strtolower( $name ) . '(\s*=)/', '${1}' . $name . '${2}', $tag[0] );
+				}
+
+				return $tag[0];
+			},
+			$svg
+		);
 	}
 
 	/**

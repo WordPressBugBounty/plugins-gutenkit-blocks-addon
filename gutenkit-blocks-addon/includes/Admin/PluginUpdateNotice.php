@@ -15,7 +15,7 @@ defined( 'ABSPATH' ) || exit;
 class PluginUpdateNotice {
 	use \Gutenkit\Traits\Singleton;
 
-	const MIN_PRO_VERSION = '2.4.0';
+	const MIN_PRO_VERSION = '2.4.5';
 
 	/**
 	 * Screens the notice appears on: WP Dashboard, Plugins, GutenKit Dashboard.

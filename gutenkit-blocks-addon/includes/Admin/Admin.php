@@ -146,9 +146,30 @@ class Admin {
 			$this->menu_link_part . '#settings'
 		);
 
-		remove_submenu_page( $this->menu_slug, $this->menu_slug );
+		/**
+		 * Filters the add-on dashboard pages listed in the GutenKit admin menu, after Settings.
+		 *
+		 * Each key is a dashboard route (the page's URL hash) and each value its menu title.
+		 * The page itself is registered in JS through the `gutenkit.dashboard.pages` filter.
+		 * GutenKit Pro adds its License page this way.
+		 *
+		 * @since 2.5.10
+		 *
+		 * @param array<string, string> $pages Menu titles keyed by route.
+		 */
+		$pages = apply_filters( 'gutenkit/admin/dashboard_pages', array() );
 
-		$this->add_license_page_menu();
+		foreach ( $pages as $route => $title ) {
+			add_submenu_page(
+				$this->menu_slug,
+				esc_html( $title ),
+				esc_html( $title ),
+				'manage_options',
+				$this->menu_link_part . '#' . $route
+			);
+		}
+
+		remove_submenu_page( $this->menu_slug, $this->menu_slug );
 	}
 
 	public function admin_menu_callback() {
@@ -241,21 +262,6 @@ class Admin {
 				// Set up script translations
 				wp_set_script_translations( 'gutenkit-dashboard', 'gutenkit-blocks-addon' );
 			}
-		}
-	}
-
-	/**
-	 * License page will be active when pro plugin is available
-	 */
-	private function add_license_page_menu(){
-		if(self::is_plugin_active('gutenkit-blocks-addon-pro/gutenkit-blocks-addon-pro.php')){
-			add_submenu_page(
-				$this->menu_slug,
-				esc_html__('License', 'gutenkit-blocks-addon'),
-				esc_html__('License', 'gutenkit-blocks-addon'),
-				'manage_options',
-				$this->menu_link_part . '#license'
-			);
 		}
 	}
 

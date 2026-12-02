@@ -4,7 +4,7 @@ Tags: block editor, gutenberg blocks, mega menu, wordpress blocks, page builder
 Requires at least: 6.1
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.5.9
+Stable tag: 2.6.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -327,6 +327,17 @@ GutenKit integrates with the following 3rd party services. Please review each se
 
 
 == Changelog ==
+
+= GutenKit Blocks Addon 2.6.0 (2026-12-01) =
+* Added: PHP filter and JS filter for adding pages to the GutenKit dashboard
+* Fixed: SVG upload rejected ("could not be sanitized") on WordPress 7.0+ when the SVG has only a viewBox.
+* Fixed: The last entries in the dashboard What's New changelog panel were cut off at the bottom of the screen
+* Fixed: GutenKit dashboard broke when opened with an unknown page in the URL; it now opens the Welcome page
+* Fixed: GutenKit admin submenu did not highlight the current dashboard page on translated sites
+* Fixed: Onboarding notices always read "Saved Successfully!" regardless of the action
+* Improved: Dashboard What's New panel header stays in place while the changelog list scrolls
+* Improved: Fun fact block preventing repeated animations.
+* Improved: Added an external link icon to Full Changelog in the dashboard What's New panel
 
 = GutenKit Blocks Addon 2.5.9 (2026-11-24) =
 * Fixed: Kadence theme compatibility PHP warnings in the editor

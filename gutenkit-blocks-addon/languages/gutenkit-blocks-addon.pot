@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-3.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: GutenKit Blocks 2.5.9\n"
+"Project-Id-Version: GutenKit Blocks 2.6.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/gutenkit-blocks-addon\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-24T08:47:11+00:00\n"
+"POT-Creation-Date: 2026-12-01T04:35:55+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: gutenkit-blocks-addon\n"
@@ -17,7 +17,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: gutenkit-blocks-addon.php
 #: build/admin/dashboard/index.js:1
-#: src/dashboard/pages/Blocks.js:32
+#: src/dashboard/pages/Blocks.js:30
 msgid "GutenKit Blocks"
 msgstr ""
 
@@ -100,7 +100,6 @@ msgstr ""
 #: build/7787.js:1
 #: build/8024.js:1
 #: build/8606.js:1
-#: build/admin/dashboard/index.js:1
 #: build/admin/dashboard/index.js:2
 #: build/blocks/nav-menu-submenu/index.js:1
 #: src/blocks/back-to-top/settings.js:115
@@ -114,8 +113,8 @@ msgstr ""
 #: src/blocks/page-list/settings.js:330
 #: src/blocks/post-grid/settings.js:72
 #: src/blocks/post-tab/settings.js:123
-#: src/dashboard/components/Header.js:14
-#: src/dashboard/pages/Settings.js:36
+#: src/dashboard/pages/index.js:23
+#: src/dashboard/pages/Settings.js:32
 msgid "Settings"
 msgstr ""
 
@@ -146,35 +145,28 @@ msgstr ""
 
 #: includes/Admin/Admin.php:103
 #: includes/Admin/Admin.php:104
-#: build/admin/dashboard/index.js:1
-#: src/dashboard/components/Header.js:11
+#: build/admin/dashboard/index.js:2
+#: src/dashboard/pages/index.js:20
 msgid "Welcome"
 msgstr ""
 
 #: includes/Admin/Admin.php:113
 #: includes/Admin/Admin.php:114
-#: build/admin/dashboard/index.js:1
-#: src/dashboard/components/Header.js:12
+#: build/admin/dashboard/index.js:2
+#: src/dashboard/pages/index.js:21
 msgid "Blocks"
 msgstr ""
 
 #: includes/Admin/Admin.php:123
 #: includes/Admin/Admin.php:124
-#: build/admin/dashboard/index.js:1
-#: src/dashboard/components/Header.js:13
+#: build/admin/dashboard/index.js:2
+#: src/dashboard/pages/index.js:22
 msgid "Modules"
 msgstr ""
 
 #: includes/Admin/Admin.php:133
 #: includes/Admin/Admin.php:134
 msgid "Popups"
-msgstr ""
-
-#: includes/Admin/Admin.php:254
-#: includes/Admin/Admin.php:255
-#: build/admin/dashboard/index.js:1
-#: src/dashboard/components/Header.js:18
-msgid "License"
 msgstr ""
 
 #: includes/Admin/Api/ActivePluginData.php:94
@@ -463,7 +455,7 @@ msgstr ""
 #: src/blocks/offcanvas/settings.js:84
 #: src/blocks/pricing-table/settings.js:113
 #: src/blocks/video/settings.js:358
-#: src/gkit-components/helper/control-options.js:53
+#: src/gkit-components/helper/control-options.js:52
 msgid "None"
 msgstr ""
 
@@ -3282,6 +3274,7 @@ msgstr ""
 #: build/9634.js:1
 #: build/9807.js:1
 #: build/blocks/mail-chimp/index.js:1
+#: build/gutenkit/components.js:1
 #: build/gutenkit/components.js:2
 #: build/gutenkit/global.js:1
 #: build/modules/class-manager/editor.js:1
@@ -3356,6 +3349,7 @@ msgstr ""
 #: src/blocks/video/settings.js:961
 #: src/blocks/video/settings.js:1191
 #: src/blocks/video/settings.js:1240
+#: src/gkit-components/components/box-shadow/index.js:63
 #: src/gkit-components/components/swiper/arrow.js:350
 #: src/gkit-components/components/swiper/arrow.js:375
 #: src/global/components/advanced-control.js:328
@@ -4890,7 +4884,7 @@ msgstr ""
 #: src/gkit-components/components/background/index.js:346
 #: src/gkit-components/components/border-control/index.js:50
 #: src/gkit-components/components/box-shadow/index.js:179
-#: src/gkit-components/helper/control-options.js:54
+#: src/gkit-components/helper/control-options.js:53
 #: src/global/components/advanced-control.js:68
 #: src/modules/class-manager/components/class-style-manager.js:528
 msgid "Custom"
@@ -5429,7 +5423,7 @@ msgstr ""
 #: src/gkit-components/components/font-family/index.js:50
 #: src/gkit-components/components/typography/font-weights.js:4
 #: src/gkit-components/components/typography/index.js:77
-#: src/gkit-components/helper/control-options.js:20
+#: src/gkit-components/helper/control-options.js:19
 #: src/global/components/advanced-control.js:65
 #: src/global/components/advanced-control.js:130
 #: src/modules/class-manager/components/class-style-manager.js:525
@@ -5901,7 +5895,7 @@ msgstr ""
 #: build/gutenkit/helpers.js:1
 #: build/modules/class-manager/editor.js:1
 #: src/blocks/advanced-tab/settings.js:1056
-#: src/gkit-components/helper/control-options.js:21
+#: src/gkit-components/helper/control-options.js:20
 #: src/modules/class-manager/components/class-style-manager.js:429
 #: src/modules/class-manager/components/class-style-manager.js:443
 msgid "Hidden"
@@ -5916,7 +5910,7 @@ msgstr ""
 #: src/blocks/video/settings.js:357
 #: src/gkit-components/components/background-overlay/index.js:344
 #: src/gkit-components/components/background/index.js:342
-#: src/gkit-components/helper/control-options.js:22
+#: src/gkit-components/helper/control-options.js:21
 #: src/modules/class-manager/components/class-style-manager.js:428
 #: src/modules/class-manager/components/class-style-manager.js:442
 #: src/modules/class-manager/components/class-style-manager.js:620
@@ -8511,6 +8505,177 @@ msgid "Close Button Position"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:6
+msgid "Mega Menu Builder"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: build/admin/onboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:10
+#: src/onboard/pages/Surprise.js:15
+msgid "Query Loop Builder"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:14
+msgid "One Page Scroll"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:18
+msgid "Dynamic Content"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: build/gutenkit/components.js:1
+#: build/gutenkit/global.js:1
+#: src/dashboard/assets/js/welcome.js:22
+#: src/gkit-components/components/animation/index.js:43
+#: src/global/components/advanced-control.js:379
+msgid "Motion Effects"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:29
+msgid "Explore GutenKit"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:31
+msgid "Visit Website"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:33
+msgid "See what’s in it for you and the features we’ve got: Patterns, Templates, Demo Blocks, and more!"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:36
+msgid "Your Feedback Matters!"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:38
+msgid "Leave a Review"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:40
+msgid "Drop us a quick review — your feedback helps us get even better at what we do!"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:43
+msgid "Demo Blocks"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:45
+msgid "Browse Demo"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:47
+msgid "Go through our huge collection of demo blocks and get fresh new design ideas for your websites."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:50
+msgid "Join the Community"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:52
+msgid "Join Now"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:54
+msgid "Be a part of the Wpmet community, connect with your fellow users, share experiences, and stay informed."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:57
+msgid "Need help?"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:59
+msgid "Contact Us"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:61
+msgid "Feel free to reach out if you ever need a hand. Our support team is always there for you."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:64
+msgid "Get a Free Block Theme"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:66
+msgid "Download Hello Blocks Theme"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/assets/js/welcome.js:68
+msgid "Install Hello Blocks, an FSE-ready, no-code Gutenberg theme built for speed and fully optimized for GutenKit."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.js:63
+msgid "Welcome to GutenKit"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.js:64
+msgid "Congratulations- you’re in! Check out the tutorial video and documentation for a smooth block editor experience! Thank you for choosing GutenKit – Bon Voyage!"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.js:72
+msgid "Create New Page"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.js:75
+msgid "Knowledge Base"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.js:93
+msgid "Subscribe now for exclusive updates, latest news, and expert tips!"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.js:94
+msgid "We promise, zero spamming, ever!"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/dashboard/pages/Welcome.js:96
+msgid "Enter your email"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: build/blocks/mail-chimp/index.js:1
+#: src/blocks/mail-chimp/deprecatedComponents/Markup_2_2_0.js:247
+#: src/blocks/mail-chimp/markup.js:403
+#: src/dashboard/pages/Welcome.js:97
+msgid "Subscribe"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: build/admin/onboard/index.js:1
+#: src/dashboard/pages/Welcome.js:99
+#: src/onboard/pages/SignUp.js:47
+msgid "Please enter valid email."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
 #: src/dashboard/components/ActivateDeactivateButton.js:102
 msgid "Deactivate All"
 msgstr ""
@@ -8573,32 +8738,7 @@ msgid "PRO"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/dashboard/components/Notice.js:7
-msgid "Saved Successfully!"
-msgstr ""
-
-#: build/admin/dashboard/index.js:1
-#: src/dashboard/components/Header.js:48
-msgid "Pro Version:"
-msgstr ""
-
-#: build/admin/dashboard/index.js:1
-#: src/dashboard/components/Header.js:48
-msgid "Free Version:"
-msgstr ""
-
-#: build/admin/dashboard/index.js:1
-#: src/dashboard/components/Header.js:51
-msgid "Upgrade to Pro"
-msgstr ""
-
-#: build/admin/dashboard/index.js:1
-#: src/dashboard/components/Header.js:53
-msgid "Changelog"
-msgstr ""
-
-#: build/admin/dashboard/index.js:1
-#: src/dashboard/pages/Modules.js:18
+#: src/dashboard/pages/Modules.js:15
 msgid "GutenKit Modules"
 msgstr ""
 
@@ -8731,269 +8871,38 @@ msgid "Ease In Out"
 msgstr ""
 
 #: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:152
-msgid "License Settings"
+#: src/dashboard/components/Header.js:41
+msgid "Pro Version:"
 msgstr ""
 
 #: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:163
-msgid "Your License Is Activated"
+#: src/dashboard/components/Header.js:41
+msgid "Free Version:"
 msgstr ""
 
 #: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:100
-msgid "License key deactivated"
+#: src/dashboard/components/Header.js:44
+msgid "Upgrade to Pro"
 msgstr ""
 
 #: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:164
-msgid "Remove license from this domain"
+#: src/dashboard/components/Header.js:46
+msgid "Changelog"
 msgstr ""
 
 #: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:168
-msgid "See The Documentation <a>Here</a>"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:177
-msgid "If you have the license key, paste the code below and activate your subscription."
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:178
-msgid "Or, follow the steps below to activate the GutenKit plugin:"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:180
-msgid "Log in to your Wpmet account to get the license key."
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:182
-msgid "If you don’t yet buy this product, get <a>GutenKit Pro</a> now."
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:185
-msgid "Copy the GutenKit Pro license key from your account and paste it below."
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:187
-msgid "Your License Key Here"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:32
-msgid "Enter a valid license key"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:189
-msgid "Please insert your license key"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:191
-msgid "Active Now"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:196
-msgid "Still can’t find your license key? <a>Knock us here!</a>"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/License.js:204
-msgid "Please enter valid license."
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:6
-msgid "Mega Menu Builder"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: build/admin/onboard/index.js:1
-#: src/dashboard/assets/js/welcome.js:10
-#: src/onboard/pages/Surprise.js:15
-msgid "Query Loop Builder"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:14
-msgid "One Page Scroll"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:18
-msgid "Dynamic Content"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: build/gutenkit/components.js:1
-#: build/gutenkit/global.js:1
-#: src/dashboard/assets/js/welcome.js:22
-#: src/gkit-components/components/animation/index.js:43
-#: src/global/components/advanced-control.js:379
-msgid "Motion Effects"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:29
-msgid "Explore GutenKit"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:31
-msgid "Visit Website"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:33
-msgid "See what’s in it for you and the features we’ve got: Patterns, Templates, Demo Blocks, and more!"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:36
-msgid "Your Feedback Matters!"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:38
-msgid "Leave a Review"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:40
-msgid "Drop us a quick review — your feedback helps us get even better at what we do!"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:43
-msgid "Demo Blocks"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:45
-msgid "Browse Demo"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:47
-msgid "Go through our huge collection of demo blocks and get fresh new design ideas for your websites."
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:50
-msgid "Join the Community"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:52
-msgid "Join Now"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:54
-msgid "Be a part of the Wpmet community, connect with your fellow users, share experiences, and stay informed."
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:57
-msgid "Need help?"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:59
-msgid "Contact Us"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:61
-msgid "Feel free to reach out if you ever need a hand. Our support team is always there for you."
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:64
-msgid "Get a Free Block Theme"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:66
-msgid "Download Hello Blocks Theme"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/assets/js/welcome.js:68
-msgid "Install Hello Blocks, an FSE-ready, no-code Gutenberg theme built for speed and fully optimized for GutenKit."
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/Welcome.js:66
-msgid "Welcome to GutenKit"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/Welcome.js:67
-msgid "Congratulations- you’re in! Check out the tutorial video and documentation for a smooth block editor experience! Thank you for choosing GutenKit – Bon Voyage!"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/Welcome.js:75
-msgid "Create New Page"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/Welcome.js:78
-msgid "Knowledge Base"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/Welcome.js:96
-msgid "Subscribe now for exclusive updates, latest news, and expert tips!"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/Welcome.js:97
-msgid "We promise, zero spamming, ever!"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/pages/Welcome.js:99
-msgid "Enter your email"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: build/blocks/mail-chimp/index.js:1
-#: src/blocks/mail-chimp/deprecatedComponents/Markup_2_2_0.js:247
-#: src/blocks/mail-chimp/markup.js:403
-#: src/dashboard/pages/Welcome.js:100
-msgid "Subscribe"
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: build/admin/onboard/index.js:1
-#: src/dashboard/pages/Welcome.js:102
-#: src/onboard/pages/SignUp.js:47
-msgid "Please enter valid email."
-msgstr ""
-
-#: build/admin/dashboard/index.js:2
-#: src/dashboard/components/Drawer.js:34
+#: src/dashboard/components/Drawer.js:35
 msgid "What's New?"
 msgstr ""
 
 #: build/admin/dashboard/index.js:2
-#: src/dashboard/components/Drawer.js:36
+#: src/dashboard/components/Drawer.js:38
 msgid "Full Changelog"
 msgstr ""
 
 #. translators: %s: release version number, e.g. "2.4.15".
 #: build/admin/dashboard/index.js:3
-#: src/dashboard/components/Drawer.js:47
+#: src/dashboard/components/Drawer.js:51
 #, js-format
 msgid "Version: %s"
 msgstr ""
@@ -9001,6 +8910,11 @@ msgstr ""
 #: build/admin/dashboard/index.js:3
 #: src/dashboard/components/Footer.js:6
 msgid "Thank you for creating with "
+msgstr ""
+
+#: build/admin/dashboard/index.js:3
+#: src/dashboard/components/Notice.js:7
+msgid "Saved Successfully!"
 msgstr ""
 
 #: build/admin/dashboard/index.js:3
@@ -10917,6 +10831,21 @@ msgid "Search Icon"
 msgstr ""
 
 #: build/gutenkit/components.js:1
+#: src/gkit-components/components/icon-picker/index.js:67
+msgid "Font Awesome Solid"
+msgstr ""
+
+#: build/gutenkit/components.js:1
+#: src/gkit-components/components/icon-picker/index.js:71
+msgid "Font Awesome Brand"
+msgstr ""
+
+#: build/gutenkit/components.js:1
+#: src/gkit-components/components/icon-picker/index.js:75
+msgid "Font Awesome Regular"
+msgstr ""
+
+#: build/gutenkit/components.js:1
 #: src/gkit-components/components/icon-picker/index.js:257
 msgid "Icon Picker"
 msgstr ""
@@ -11220,42 +11149,42 @@ msgid "Create a GutenKit Container block from the selected multiple blocks."
 msgstr ""
 
 #: build/gutenkit/helpers.js:1
-#: src/gkit-components/helper/control-options.js:5
+#: src/gkit-components/helper/control-options.js:4
 msgid "Blue 20"
 msgstr ""
 
 #: build/gutenkit/helpers.js:1
-#: src/gkit-components/helper/control-options.js:6
+#: src/gkit-components/helper/control-options.js:5
 msgid "Blue 40"
 msgstr ""
 
 #: build/gutenkit/helpers.js:1
-#: src/gkit-components/helper/control-options.js:7
+#: src/gkit-components/helper/control-options.js:6
 msgid "Red 40"
 msgstr ""
 
 #: build/gutenkit/helpers.js:1
-#: src/gkit-components/helper/control-options.js:8
+#: src/gkit-components/helper/control-options.js:7
 msgid "Red 70"
 msgstr ""
 
 #: build/gutenkit/helpers.js:1
-#: src/gkit-components/helper/control-options.js:55
+#: src/gkit-components/helper/control-options.js:54
 msgid "Mountains"
 msgstr ""
 
 #: build/gutenkit/helpers.js:1
-#: src/gkit-components/helper/control-options.js:56
+#: src/gkit-components/helper/control-options.js:55
 msgid "Clouds"
 msgstr ""
 
 #: build/gutenkit/helpers.js:1
-#: src/gkit-components/helper/control-options.js:57
+#: src/gkit-components/helper/control-options.js:56
 msgid "Drops"
 msgstr ""
 
 #: build/gutenkit/helpers.js:1
-#: src/gkit-components/helper/control-options.js:58
+#: src/gkit-components/helper/control-options.js:57
 msgid "ZigZag"
 msgstr ""
 
