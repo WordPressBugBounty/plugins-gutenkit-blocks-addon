@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-3.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: GutenKit Blocks 2.6.0\n"
+"Project-Id-Version: GutenKit Blocks 2.6.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/gutenkit-blocks-addon\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-01T04:35:55+00:00\n"
+"POT-Creation-Date: 2026-12-09T12:55:41+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: gutenkit-blocks-addon\n"
@@ -4179,12 +4179,14 @@ msgstr ""
 #: build/3891.js:1
 #: build/6949.js:1
 #: build/9242.js:1
+#: build/gutenkit/components.js:1
 #: src/blocks/advanced-image/settings.js:75
 #: src/blocks/donut-progress-bar/settings.js:142
 #: src/blocks/heading/settings.js:269
 #: src/blocks/image-box/settings.js:64
 #: src/blocks/image-comparison/settings.js:82
 #: src/blocks/image-comparison/settings.js:100
+#: src/gkit-components/components/image-choose/index.js:53
 msgid "Choose Image"
 msgstr ""
 
@@ -6622,7 +6624,7 @@ msgstr ""
 #: build/5771.js:1
 #: build/blocks/business-hours-item/index.js:1
 #: build/blocks/countdown-timer/index.js:1
-#: src/blocks/business-hours-item/edit.js:45
+#: src/blocks/business-hours-item/edit.js:46
 #: src/blocks/business-hours/settings.js:110
 #: src/blocks/countdown-timer/markup.js:36
 msgid "Day"
@@ -6630,7 +6632,7 @@ msgstr ""
 
 #: build/5771.js:1
 #: build/blocks/business-hours-item/index.js:1
-#: src/blocks/business-hours-item/edit.js:53
+#: src/blocks/business-hours-item/edit.js:54
 #: src/blocks/business-hours/settings.js:149
 msgid "Time"
 msgstr ""
@@ -9594,12 +9596,12 @@ msgid "Version %s"
 msgstr ""
 
 #: build/blocks/advanced-accordion-item/index.js:1
-#: src/blocks/advanced-accordion-item/edit.js:165
+#: src/blocks/advanced-accordion-item/edit.js:166
 msgid "How do I get started?"
 msgstr ""
 
 #: build/blocks/advanced-accordion/index.js:1
-#: src/blocks/advanced-accordion/appender-button.js:7
+#: src/blocks/advanced-accordion/edit.js:68
 msgid "Add Accordion Item"
 msgstr ""
 
@@ -9656,7 +9658,7 @@ msgid "Learn more"
 msgstr ""
 
 #: build/blocks/business-hours/index.js:1
-#: src/blocks/business-hours/appender-button.js:6
+#: src/blocks/business-hours/edit.js:70
 msgid "Add Business Hours Item"
 msgstr ""
 
@@ -9700,17 +9702,17 @@ msgid "Enter text"
 msgstr ""
 
 #: build/blocks/faq-item/index.js:1
-#: src/blocks/faq-item/edit.js:45
+#: src/blocks/faq-item/edit.js:46
 msgid "Write Your Question Here..."
 msgstr ""
 
 #: build/blocks/faq-item/index.js:1
-#: src/blocks/faq-item/edit.js:55
+#: src/blocks/faq-item/edit.js:56
 msgid "Write Your Answer Here..."
 msgstr ""
 
 #: build/blocks/faq/index.js:1
-#: src/blocks/faq/appender-button.js:6
+#: src/blocks/faq/edit.js:66
 msgid "Add FAQ Item"
 msgstr ""
 
@@ -10444,6 +10446,11 @@ msgid "Select a device"
 msgstr ""
 
 #: build/gutenkit/components.js:1
+#: src/gkit-components/components/select/index.js:41
+msgid "Select…"
+msgstr ""
+
+#: build/gutenkit/components.js:1
 #: src/gkit-components/components/media/index.js:83
 msgid "Choose Media"
 msgstr ""
@@ -10668,6 +10675,11 @@ msgstr ""
 #: build/gutenkit/components.js:1
 #: src/gkit-components/components/css-filters/index.js:147
 msgid "Sepia"
+msgstr ""
+
+#: build/gutenkit/components.js:1
+#: src/gkit-components/components/block-appender/index.js:84
+msgid "Add Item After"
 msgstr ""
 
 #: build/gutenkit/components.js:1
@@ -11191,17 +11203,17 @@ msgstr ""
 #: build/modules/breakpoints/editor.js:1
 #: build/modules/breakpoints/editor.js:4
 #: src/modules/breakpoints/components/breakpoint-sidebar.js:8
-#: src/modules/breakpoints/components/device-dropdown.js:168
+#: src/modules/breakpoints/components/device-dropdown.js:170
 msgid "Breakpoints Settings"
 msgstr ""
 
 #: build/modules/breakpoints/editor.js:1
-#: src/modules/breakpoints/components/device-dropdown.js:187
+#: src/modules/breakpoints/components/device-dropdown.js:189
 msgid "Preview in new tab"
 msgstr ""
 
 #: build/modules/breakpoints/editor.js:1
-#: src/modules/breakpoints/components/device-dropdown.js:205
+#: src/modules/breakpoints/components/device-dropdown.js:207
 msgid "View Site"
 msgstr ""
 

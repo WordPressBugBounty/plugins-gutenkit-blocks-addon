@@ -4235,7 +4235,6 @@ return array(
 		),
 		'textdomain' => 'gutenkit-blocks-addon',
 		'editorScript' => 'file:./index.js',
-		'editorStyle' => 'file:./index.css',
 		'style' => 'file:./style-index.css'
 	),
 	'business-hours-item' => array(
@@ -7204,7 +7203,6 @@ return array(
 		),
 		'textdomain' => 'gutenkit-blocks-addon',
 		'editorScript' => 'file:./index.js',
-		'editorStyle' => 'file:./index.css',
 		'style' => 'file:./style-index.css'
 	),
 	'faq-item' => array(

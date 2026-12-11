@@ -493,6 +493,14 @@ class BlockList extends \Gutenkit\Core\ConfigList
 				'category'  => 'general',
 				'status' => 'active',
 			),
+			'woo-product-images' => array(
+				'slug'     => 'woo-product-images',
+				'title'    => 'Woo Product Images',
+				'package'  => 'pro',
+				'category' => 'woocommerce',
+				'badge'    => ['new'],
+				'status'   => 'active',
+			),
 			'post-title' => array(
 				'slug'            => 'post-title',
 				'title'           => 'Post Title',
