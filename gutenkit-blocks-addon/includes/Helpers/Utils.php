@@ -1210,6 +1210,59 @@ class Utils {
 	}
 
 	/**
+	 * Reduce a block identifier attribute (blockID) to a safe token.
+	 *
+	 * The editor generates it (the block's client id), but it is stored in post
+	 * content, so whoever last saved the post controls it. It is printed into id
+	 * attributes and render templates, so only the characters an id needs are kept:
+	 * letters, digits, `_` and `-`. Generated values pass through unchanged.
+	 *
+	 * @param mixed $value Stored attribute value.
+	 * @return string Sanitized token, or '' when nothing usable is left.
+	 */
+	public static function sanitize_block_identifier($value) {
+		if ( ! is_string( $value ) && ! is_int( $value ) ) {
+			return '';
+		}
+
+		return sanitize_html_class( (string) $value );
+	}
+
+	/**
+	 * Reduce a blockClass attribute to a safe, space separated list of class names.
+	 *
+	 * Usually a single generated class (`gkit1a2b3c`), but some blocks store more than
+	 * one: Advanced Tab and Toggle items save `gkit-block-<uuid> active`, sometimes with
+	 * runs of spaces. The value is printed into class attributes and CSS selectors, so
+	 * each class keeps only letters, digits, `_` and `-`.
+	 *
+	 * A value already made of those characters and whitespace is returned byte for byte,
+	 * so markup and selectors stay exactly as they were. Only a value carrying anything
+	 * else is rebuilt, class by class.
+	 *
+	 * @param mixed $value Stored attribute value.
+	 * @return string Sanitized class list, or '' when nothing usable is left.
+	 */
+	public static function sanitize_block_class($value) {
+		if ( ! is_string( $value ) && ! is_int( $value ) ) {
+			return '';
+		}
+
+		$value = (string) $value;
+
+		// Whitespace here is the CSS set (space, tab, LF, CR, FF), which separates classes
+		// in an attribute and acts as a descendant combinator in a selector.
+		if ( 1 === preg_match( '/^[A-Za-z0-9_\- \t\n\r\f]*$/', $value ) ) {
+			return $value;
+		}
+
+		$classes = preg_split( '/[ \t\n\r\f]+/', $value, -1, PREG_SPLIT_NO_EMPTY );
+		$classes = array_filter( array_map( 'sanitize_html_class', $classes ), 'strlen' );
+
+		return implode( ' ', $classes );
+	}
+
+	/**
 	 * Post meta keys whose value is emitted as css.
 	 *
 	 * Filterable so the pro plugin can register its own without this list having

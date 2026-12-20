@@ -511,6 +511,20 @@ class AssetGenerator extends \Gutenkit\Libs\FontLoadLocally {
 	public function enqueue_fonts_inline($fonts_url) {
 		if (empty($fonts_url)) return;
 
+		// The URL is printed inside a quoted CSS url(), so it must not be able to close the
+		// string or the function: keep only http(s) URLs and percent-encode the characters
+		// that could break out. Valid font URLs never contain them, so nothing legitimate changes.
+		$fonts_url = esc_url_raw($fonts_url, array('http', 'https'));
+		if (empty($fonts_url)) return;
+
+		$fonts_url = strtr($fonts_url, array(
+			"'"  => '%27',
+			'"'  => '%22',
+			'('  => '%28',
+			')'  => '%29',
+			'\\' => '%5C',
+		));
+
 		$handle    = 'gkit-google-fonts-cdn';
 		$fonts_css = "@import url('$fonts_url');";
 

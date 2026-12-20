@@ -1,339 +1,311 @@
-=== GutenKit – Page Builder Blocks, Patterns, and Templates for Gutenberg Block Editor ===
+=== GutenKit – Gutenberg Blocks, Page Builder, Patterns & Templates for Block Editor ===
 Contributors: Roxnor, Ataurr, aion11
-Tags: block editor, gutenberg blocks, mega menu, wordpress blocks, page builder
+Tags: gutenberg blocks, page builder, block editor, mega menu, wordpress blocks
 Requires at least: 6.1
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.6.1
+Stable tag: 2.6.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-GutenKit – Ultimate no-code Gutenberg blocks to design stunning web pages and visually stunning posts in WordPress block editor.
+Free Gutenberg blocks and page builder for the WordPress block editor, with 400+ free templates and patterns, menus, post grids, tabs and accordions.
 
 == Description ==
 
+**GutenKit is a Gutenberg blocks plugin that turns the WordPress block editor into a full page builder.** You get flexible containers, custom Gutenberg blocks, block patterns and website templates, so you can build pages, headers, footers and landing pages without code and without leaving the editor you already use.
 
-No more struggling with complicated page builders or the need for coding expertise in WordPress editor.
+Start with **35 free Gutenberg blocks** and **400+ free templates and patterns**. Upgrade to Pro when you need the Gutenberg mega menu builder, query loop builder, dynamic content or scroll effects. Together, free and Pro give you **84+ blocks and modules** and **1,383 patterns and templates**.
 
-[Introducing GutenKit for Gutenberg](https://wpgutenkit.com/?utm_source=org&utm_medium=readme), the best Gutenberg page builder with ready custom blocks to experience the best website design experience right inside the WordPress block editor.
-
-Gutenkit block builder plugin brings the familiar ease of drag-and-drop design to Gutenberg, making it feel just like using a page builder—but faster and more lightweight. With Gutenberg’s native drag-and-drop interface, **65+ page builder blocks**, **20+ versatile modules**, and **900+ Gutenberg templates**, GutenKit finds itself among the best Gutenberg addons where you can create professional, responsive web content in minutes.
-
-With features like a Gutenberg mega menu, query loop builder, dynamic content, flexible containers, advanced parallax, and responsive breakpoints, GutenKit is the best addon for Gutenberg - a complete WordPress Gutenberg page builder.
-
-⚓Explore **GutenKit capabilities** in action: [Check Live Demo](https://wordpress.org/plugins/gutenkit-blocks-addon/?preview=1)
-
-Let’s experience the future of web design with **GutenKit for Gutenberg Blocks** – design without limits.
+[Try the Live Demo](https://wordpress.org/plugins/gutenkit-blocks-addon/?preview=1) | [All Blocks](https://wpgutenkit.com/blocks/?utm_source=org&utm_medium=readme) | [Templates](https://wpgutenkit.com/templates/?utm_source=org&utm_medium=readme) | [Documentation](https://wpgutenkit.com/doc/?utm_source=org&utm_medium=readme) | [Support](https://wpmet.com/support-ticket-form/?utm_source=org&utm_medium=readme) | [Get Pro](https://wpgutenkit.com/pricing/?utm_source=org&utm_medium=readme)
 
 https://www.youtube.com/watch?v=mCIO63p1wQM
 
-[GutenKit Home Page](https://wpgutenkit.com/?utm_source=org&utm_medium=readme) | [Custom Gutenberg Blocks](https://wpgutenkit.com/blocks/?utm_source=org&utm_medium=readme) | [GutenKit Templates](https://wpgutenkit.com/templates/?utm_source=org&utm_medium=readme) | [Blog](https://wpmet.com/blog/?utm_source=org&utm_medium=readme) | [Documentation](https://wpmet.com/doc/gutenkit/?utm_source=org&utm_medium=readme) | [Need Support?](https://wpmet.com/support-ticket-form/?utm_source=org&utm_medium=readme) | [How to get started with GutenKit Pro](https://wpmet.com/doc/purchase-activate-gutenkit-pro/?utm_source=org&utm_medium=readme) |
+### Why Choose GutenKit as Your Gutenberg Page Builder?
 
+* **Works inside the block editor.** There is no separate page builder to learn. Add a block, style it, publish.
+* **Made for complex layouts.** Nest flex containers, drag to resize them and add shape dividers.
+* **Responsive on every screen.** Set spacing, size and alignment for each device.
+* **Ready for Full Site Editing.** Use our WordPress blocks in pages, posts, templates, headers and footers.
+* **Lightweight Gutenberg blocks.** Pages load the CSS and JavaScript of the blocks they use, with no jQuery dependency.
+* **You stay in control.** Turn any block or module you do not need off from the dashboard.
 
-##  Key Features
+### 35 Free Gutenberg Blocks
 
-👉 Complete **WordPress Gutenberg page builder** functionality
+#### Layout and Content Blocks
 
-👉 Easiest way to build **COMPLEX LAYOUTS**
+* [Container](https://wpgutenkit.com/modules/container/?utm_source=org&utm_medium=readme): The Gutenberg container block builds full-width or boxed sections with backgrounds, overlays and shape dividers.
+* [Heading](https://wpgutenkit.com/blocks/heading/?utm_source=org&utm_medium=readme): Add a title, subtitle, separator and highlighted text in one heading block.
+* [Advanced Tab](https://wpgutenkit.com/blocks/advanced-tab/?utm_source=org&utm_medium=readme): Organize content in horizontal or vertical Gutenberg tabs and link straight to a tab.
+* [Advanced Accordion](https://wpgutenkit.com/doc/gutenkit-accordion-block/?utm_source=org&utm_medium=readme): Create a WordPress accordion with collapsible sections and place other blocks inside them.
+* [FAQ](https://wpgutenkit.com/doc/gutenkit-faq-block/?utm_source=org&utm_medium=readme): Add a Gutenberg FAQ block with clear questions and answers.
+* Advanced Paragraph, Drop Cap, Button, [Dual Button](https://wpgutenkit.com/blocks/dual-button/?utm_source=org&utm_medium=readme), Icon and [Icon Box](https://wpgutenkit.com/blocks/icon-box/?utm_source=org&utm_medium=readme).
 
-👉 Perfect **FULL SITE EDITOR (FSE)** compatible solution
+#### Gutenberg Image and Video Blocks
 
-👉 **RESPONSIVE BREAKPOINTS** for mobile, desktop & tab
+* [Image Comparison](https://wpgutenkit.com/blocks/image-comparison/?utm_source=org&utm_medium=readme): Show before and after images with a slider.
+* [Video](https://wpgutenkit.com/doc/gutenkit-video-block/?utm_source=org&utm_medium=readme): Add YouTube, Vimeo or self-hosted video, inline or in a popup.
+* Advanced Image with lightbox, [Image Box](https://wpgutenkit.com/blocks/image-box/?utm_source=org&utm_medium=readme) and Image Accordion.
 
-👉 **MEGA MENU** Builder for Gutenberg
+#### Marketing and Business Blocks
 
-👉 **QUERY LOOP BUILDER** for dynamic websites
+* [Pricing Table](https://wpgutenkit.com/blocks/pricing-table/?utm_source=org&utm_medium=readme): Compare plans, prices and features in a Gutenberg pricing table.
+* [Testimonial](https://wpgutenkit.com/blocks/testimonial/?utm_source=org&utm_medium=readme): Show customer reviews and star ratings in a slider.
+* [Countdown Timer](https://wpgutenkit.com/blocks/countdown-timer/?utm_source=org&utm_medium=readme): Count down to a sale, launch or event.
+* [Team](https://wpgutenkit.com/blocks/team/?utm_source=org&utm_medium=readme): Show member photos, bios and social links.
+* [Mailchimp](https://wpgutenkit.com/doc/gutenkit-mailchimp-block/?utm_source=org&utm_medium=readme): Collect newsletter subscribers with a styled signup form.
+* Business Hours, Fun Fact number counter, Progress Bar, Donut Progress Bar, Social Icons and Social Share.
 
-👉 Full-width flexible **CONTAINER** with inline editing
+#### Gutenberg Post Grid and Blog Blocks
 
-👉 **Parallax** and **motion animation** effects for WordPress blocks
+* [Post Grid](https://wpgutenkit.com/blocks/post-grid/?utm_source=org&utm_medium=readme): Show your latest posts in a grid from the categories you choose.
+* [Blog Posts](https://wpgutenkit.com/blocks/blog-posts/?utm_source=org&utm_medium=readme): List posts with image, excerpt, author, date and a read more button.
+* [Post Tab](https://wpgutenkit.com/blocks/post-tab/?utm_source=org&utm_medium=readme): Sort posts or custom post types into category tabs.
 
-👉 **COPY PASTE STYLES** across Gutenberg block builder
+#### Gutenberg Header, Footer and Menu Blocks
 
-👉 **65+ WordPress block** editor-supported blocks
-
-👉 **1000+ GUTENBERG TEMPLATES** and pre-designed block patterns
-
-👉 A Gutenberg Website Builder with faster loading assets & optimized for **PERFORMANCE**
-
-## Design Responsive Pages with Custom Breakpoints
-
-GutenKit’s [Breakpoints module](https://wpgutenkit.com/modules/breakpoints/?utm_source=org&utm_medium=readme)  revolutionizes how you design a responsive website in the block editor. Now you can adjust the responsive breakpoint settings right inside the Gutenberg editor where you design your pages.
-
-With GutenKit’s **six additional custom breakpoints**, every block is a responsive block in your Gutenberg editor. You can add breakpoints for **mobiles**, **desktops**, **laptops**, **tablets**, **wide screens**, and **landscape** mode.
-
-This ensures that your website design, content layouts, and every responsive block fits perfectly into any screen, providing a seamless user experience across all devices.
-
-## Gutenberg Mega Menu Builder
-
-
-**GutenKit comes with the easiest way to build a mega menu for Gutenberg.**
-With the [Gutenberg Mega Menu builder block](https://wpgutenkit.com/blocks/mega-menu-builder/?utm_source=org&utm_medium=readme) you can create multi-dimensional dropdown menus with submenus.
-
-Using this Gutenberg addon you can create an entire mega menu inside the block editor. You just need to add submenu items and link them to existing website pages. But with this Gutenberg mega menu builder for WordPress, you can even add new items in the menu that will be automatically saved as draft pages on your WordPress site.
-
-GutenKit’s Gutenberg Mega Menu Builder lets you add any blocks as menu items including containers, carousels, tabs & more. So provide a smoother browsing experience with better navigation using GutenKit mega menu builder.
-
-## Build No-code Dynamic Websites in Gutenberg
-
-⭐ **Query Loop Builder**
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/EztR8huF1oA?si=dvkj1x-WaPmp4Hce" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-[Query Loop Builder](https://wpgutenkit.com/blocks/query-builder/?utm_source=org&utm_medium=readme) block is a dynamic Gutenberg block that helps to show your website post dynamically. You can filter the content based on the **post type**, **taxonomy**, **meta query**, **date query**, **author**, **post status**, and more.
-
-https://youtu.be/EztR8huF1oA?si=XeVzH6CCnNGZWp3c
-
-Do all of the advanced filtering without even writing a single line of code. You can **visually query** the WordPress database and show your website post dynamically with the unmatched flexibility of this advanced Gutenberg blocks plugin.
-
-⭐ **Dynamic Block Content for Gutenberg** 
-
-The [GutenKit dynamic block](https://wpgutenkit.com/modules/dynamic-content/?utm_source=org&utm_medium=readme) feature turns the Gutenberg builder into a true dynamic block editor. Insert post tags, site titles, author names, and user data into any dynamic block by selecting 'Dynamic Content' in the block settings.
-
-Additionally, a fallback value can be set to display default content when specific data isn't available. This functionality enhances content personalization and adaptability on WordPress sites.
-
-⭐ **Display Conditions**
-
-[Display Condition module](https://wpgutenkit.com/modules/display-conditions/?utm_source=org&utm_medium=readme) from the GutenKit Gutenberg addon provides a versatile way to control the visibility of your content based on various conditions. Through the easy-to-use interface of this WordPress Gutenberg block conditions plugin, you can set specific criteria. This ensures that only relevant content is displayed to your visitors, enhancing their experience and improving your website’s overall effectiveness.
-
-##  Build Faster Loading, SEO-Friendly Website in Gutenberg Block Editor
-
-GutenKit blocks comes with-
-
-🚀 Fast Loading Assets
-
-🚀 Optimal Performance Ratings
-
-🚀 Higher SEO Scores
-
-🚀 Block API Version 3 Support
-
-### How GutenKit Keeps Your Site Fast:
-
-✅ Loads only the CSS and JavaScript for blocks actually used on each page
-    
-✅ 900+ inline SVG icons - load individual icons, never the full library
-    
-✅ No external font-loading delays - Google Fonts load locally
-    
-✅ Block API v3 support for maximum editor rendering performance
-    
-✅ Zero jQuery dependency - pure, modern JavaScript
-
-
-## Gutenberg Page Builder for Full Site Editing
-
-Create pages layouts, header footer and block patterns for the entire website in the site editor with GutenKit page builder blokcs.
-
-https://youtu.be/Zw1vrrsCDYQ?si=u2_Qg7sKMLVKMbfv
-
-All GutenKit blocks, block patterns, and templates seamlessly work in WordPress's **Full Site Editor (FSE)** to help you make a unique design for your website.
-
-Overall, this WordPress full site editor compatible Gutenberg addon ensures a user-friendly and dynamic touch to your content creation.
-
-## Create Eye-catchy Pages With Gutenberg Addon Blocks
-
-This WordPress page builder block editor empowers you to create visually stunning and engaging web pages with its dynamic animation features. By seamlessly integrating animation into your content, you can captivate your audience and leave a lasting impression.
-
-## Design Stunning Websites (NO CODE) with GutenKit’s Templates Library and Icons
-
-🔥 **1000+ Pre-designed Patterns & Templates**
-
-GutenKit ships **1000+ Gutenberg templates** and ready-made block patterns. Every Gutenberg template simplifies the design process, giving a quick start to build beautiful, functional layouts in the WordPress Gutenberg editor.
-
-**➡️**Get access to this WordPress Gutenberg page builder's library of  [**professionally designed pre-made templates & Patterns**](https://wpgutenkit.com/templates/).
-
-🔥 **900+ Inline SVG Font Icons**
-
-This amazing [GutenKit icon library](https://wpgutenkit.com/modules/icon-pack/?utm_source=org&utm_medium=readme) offers an efficient loading mechanism, allowing users to access and utilize individual icons without loading the entire library. It leads to a swift user experience.
-
-## Create Complex Layouts in WordPress Block Editor
-
-Let GutenKit’s page builder blocks help you bring your website to life hassle-free. With **65+ blocks**, you can easily design dynamic and beautiful web pages within the Gutenberg WordPress block editor.
-
-🔷 **Use Containers with page-builder-like controls**
-
-The [Gutenberg Container block](https://wpgutenkit.com/modules/container/?utm_source=org&utm_medium=readme) makes the block editor a true page builder. This allows you to create custom sections and group content within the Gutenberg editor. You can adjust container width simply by dragging the mouse cursor to right or left, much like the **inline editing experience** in page builders.
-
-Besides, this page builder block offers a range of layout options, enabling effortless customization including **full-width** and **boxed containers** with background, padding, and endless customizations.
-
-🔷 **Advanced Parallax for Gutenberg**
-
-Add a stunning [parallax](https://wpgutenkit.com/modules/parallax-effect/) effect to any block. Choose from **transparency, classic, rotate, lower bounce, horizontal scroll** parallax styles - the most versatile WordPress parallax block available.
-
-🔷 **Advanced Video Gallery**
-
-Create A [Filterable Video Gallery](https://wpgutenkit.com/blocks/video-gallery/) using ready blocks. Showcase the best videos in your website with a few clicks. Let your visitors filter them based on their need.
-
-🔷 **Copy Paste Styles**
-
-https://youtu.be/BaV1j6b8j50?si=Eqobe8SwZwBMLjmj
-
-The [Gutenberg copy-and-paste styles](https://wpgutenkit.com/modules/copy-paste-styles/?utm_source=org&utm_medium=readme) across blocks let you apply a stunning design you’ve crafted to other elements in seconds. So, it ensures a consistent and professional look for your website without repetitive adjustments.
-
-🔷 **Organize Content in Advanced Tab**
-
-With the [Gutenberg Advanced Tab Block](https://wpgutenkit.com/blocks/advanced-tab/?utm_source=org&utm_medium=readme), you can organize information into tabbed sections for a convenient browsing experience. You’ll get pre-designed templates for the tabs, global styles, advanced customization settings, and so on.
-
-🔷 **Present Content Smartly with Advanced Accordions**
-
-The [Gutenberg Accordion block](https://wpgutenkit.com/blocks/advanced-tab/?utm_source=org&utm_medium=readme) in GutenKit is your key to creating sleek and interactive content. This drag-and-drop WordPress accordion block allows you to create collapsible sections. You can organize any content in a structured and tidy way with this WordPress Gutenberg Plugin.
-
-
-🔷 **WordPress Heading Block – Craft Catchy Headings**
-
-Craft stunning H1, H2, H3 headings using the [GutenKit WordPress heading block](https://wpgutenkit.com/blocks/heading/?utm_source=org&utm_medium=readme) — the most customizable WordPress heading block available in any Gutenberg addon. 
-
-🔷 **Off-canvas menu**
-
-Now you can design and integrate space-saving off-canvas menus with our [Gutenberg Offcanvas block](https://wpgutenkit.com/blocks/offcanvas/?utm_source=org&utm_medium=readme). The handy tool allows you to make menus that slide smoothly into view and ensures easy access to all your important website sections.
-
-🔷 **Global Color Scheme**
-
-Take control of your website’s color palette with our seamless Gutenberg block editor integration. Design cohesive layouts by leveraging the [Global Color Scheme feature](https://wpmet.com/doc/gutenkit-global-color-palette-compatibility/?utm_source=org&utm_medium=readme).
-
-## Create User-Friendly WordPress Menus
-
-Besides the mega menu, GutenKit helps you create menus in the WordPress block editor in the easiest way. You can design different types of menus including Nav Menu, or Offcanvas menu that perfectly complements your website’s aesthetic, ensuring a smooth user experience.
+* [Nav Menu](https://wpgutenkit.com/blocks/nav-menu/?utm_source=org&utm_medium=readme): Build a responsive WordPress navigation menu with submenus and a mobile menu.
+* [Offcanvas](https://wpgutenkit.com/blocks/offcanvas/?utm_source=org&utm_medium=readme): Add a slide-in side menu or panel that holds any block.
+* Page List, Header Info and Back to Top.
 
 https://www.youtube.com/watch?v=E5m6RK6sjBQ
 
-### 🔷 Make Beautiful Nav Menu
+Need a data or comparison table? Install the free [TableKit](https://wordpress.org/plugins/table-builder-block/) plugin to add the Table Builder block.
 
-With [GutenKit’s Nav Menu](https://wpgutenkit.com/blocks/nav-menu/?utm_source=org&utm_medium=readme), making stunning navigation menus becomes a breeze. You can design WordPress navigation menus that perfectly ensure a site-wide smooth user experience and complement your website’s aesthetic.
+### Free Gutenberg Addon Modules for Better Design Control
 
-### 🔷 Modernize Design with Offcanvas Menu
+* **[Responsive Breakpoints](https://wpgutenkit.com/modules/breakpoints/?utm_source=org&utm_medium=readme):** Design for mobile, mobile landscape, tablet, tablet landscape, laptop and wide screens as well as desktop. Set your own widths inside the editor.
+* **[Copy Paste Styles](https://wpgutenkit.com/modules/copy-paste-styles/?utm_source=org&utm_medium=readme):** Copy the design of one block and paste it onto another.
+* **Entrance Animation:** Add Gutenberg animation to blocks as they come into view.
+* **Class Manager:** Save a style as a reusable class and edit it in one place.
+* **Visibility:** Hide a GutenKit block on the devices you choose.
+* **Page Settings:** Set the background, margin and padding of a single page.
+* **[Icon Pack](https://wpgutenkit.com/modules/icon-pack/?utm_source=org&utm_medium=readme):** Pick from 900+ inline SVG icons plus Font Awesome, or upload your own SVG.
 
-In terms of modernizing and space optimization, the [Offcanvas block](https://wpgutenkit.com/blocks/offcanvas/?utm_source=org&utm_medium=readme) from this Gutenberg add-on is the perfect solution in the WordPress block editor. You can design and integrate space-saving off-canvas menus with our Offcanvas block. The handy tool allows you to make menus that slide smoothly into view and ensures easy access to all your important website sections.
+https://youtu.be/BaV1j6b8j50
 
-## Start Your Blogging Site With Various Post Blocks
+### Gutenberg Templates and Block Patterns Library
 
-Ready to begin blogging journey with different GutenKit Post Blocks? From captivating headlines to engaging multimedia, you can create posts that resonate with your audience and leave a lasting impression.
+Do not start from a blank page. Use a starter template instead. Open the Template Library in the editor, preview a design and import it in a few clicks. You can then change every block, color and image.
 
-☑️ **Post Grid**
+* **Block patterns** for single sections such as hero, pricing, team and testimonials
+* **Pages** for a complete page layout
+* **Templates** for a full website design
 
-Visualize your latest content elegantly with the [Gutenberg Post Grid block](https://wpgutenkit.com/blocks/post-grid/?utm_source=org&utm_medium=readme) in the WordPress block editor. It helps to showcase posts in a grid layout, providing a modern and engaging way for users to discover your latest articles or products.
+The library has [1,383 Gutenberg templates and patterns](https://wpgutenkit.com/templates/?utm_source=org&utm_medium=readme). 400+ of them are free, and you can filter by Free, Pro and category.
 
-☑️ **Blog Posts**
+### Full Site Editing (FSE) With Gutenberg Blocks
 
-GutenKit [Blog Posts for Gutenberg](https://wpgutenkit.com/blocks/blog-posts/?utm_source=org&utm_medium=readme) lets you display posts by category, date, or popularity in stylish layouts, with support for text, images, videos, and more.
+Use GutenKit blocks in the WordPress Site Editor as a header footer builder, and design your archive and single post templates too. Blocks can use your theme's [global color palette](https://wpgutenkit.com/doc/gutenkit-global-color-palette-compatibility/?utm_source=org&utm_medium=readme), so your design stays consistent across the site.
 
-☑️ **Post Tab**
+https://youtu.be/Zw1vrrsCDYQ
 
-[GutenKit Post Tab block](https://wpgutenkit.com/blocks/post-tab/?utm_source=org&utm_medium=readme) helps to organize the blog posts into different categories or topics. For your WordPress site, you can create post tabs for each category, allowing readers to easily navigate and find the content they’re interested in.
+### Built to Keep Your WordPress Site Fast
 
-☑️ **Reading Progress Bar**
+* Loads CSS and JavaScript for the blocks used on the page
+* Loads the icons you pick as inline SVG, not a whole icon font
+* Can host Google Fonts on your own server (turn it on in settings)
+* Adds lazy loading to images in GutenKit blocks
+* Uses Block API version 3 in every block
+* Needs no jQuery
 
-The [Reading Progress Bar block](https://wpgutenkit.com/blocks/progress-bar/?utm_source=org&utm_medium=readme) in WordPress Block editor serves as a visual representation of progress or completion. Our block functionality includes a diverse range of templates and styles, allowing customization of percentages, progress, and duration indicators.
+### Unlock More With GutenKit Pro
 
-## Interactive Response to Visitor’s Actions
+[GutenKit Pro](https://wpgutenkit.com/pricing/?utm_source=org&utm_medium=readme) adds 38 more blocks and 19 modules, plus extra styles for Nav Menu, Offcanvas, Advanced Tab and Advanced Accordion. Everything in this section needs Pro.
+
+#### Gutenberg Mega Menu Builder (Pro)
+
+Build a mega menu inside the block editor with the [Mega Menu block](https://wpgutenkit.com/blocks/mega-menu-builder/?utm_source=org&utm_medium=readme). Drop containers, images, tabs or other blocks into the dropdown and set its width and position. It works with the free Nav Menu block.
+
+#### Query Loop Builder (Pro)
+
+The [Query Loop Builder](https://wpgutenkit.com/blocks/query-builder/?utm_source=org&utm_medium=readme) shows posts, pages and custom post types in your own design. Filter by taxonomy, author, date, status or custom field without writing a query. Choose a grid, masonry, flex or carousel layout and add pagination.
+
+https://youtu.be/EztR8huF1oA
+
+#### Dynamic Content and Display Conditions (Pro)
+
+* **[Dynamic Content](https://wpgutenkit.com/modules/dynamic-content/?utm_source=org&utm_medium=readme):** Pull post, author, user and site data, custom fields and Advanced Custom Fields (ACF) values into your blocks. Set a fallback for empty values.
+* **[Display Conditions](https://wpgutenkit.com/modules/display-conditions/?utm_source=org&utm_medium=readme):** Show or hide a block by login status, user role, date, day, browser, operating system or referrer URL.
+
+#### Gutenberg Parallax, Animation and Design Effects (Pro)
+
+* **[Parallax and Scrolling Effects](https://wpgutenkit.com/modules/parallax-effect/?utm_source=org&utm_medium=readme):** Move, rotate, scale, blur or fade blocks on scroll.
+* **[Interactions](https://wpgutenkit.com/modules/interactions/?utm_source=org&utm_medium=readme):** Trigger animations and show, hide or toggle elements.
+* **Glass Morphism and Liquid Glass:** Add a frosted or liquid glass effect to a block.
+* **Scroll tools:** Sticky, One Page Scroll, Smooth Scroll, Scroll Spy and Video Scroller.
+* **More effects:** Marquee, Particles, Mouse Tilt, Mouse Track, Masking, CSS Transform, Advanced Tooltip and Custom CSS.
+
 https://www.youtube.com/watch?v=aEjs_UtSRlE
 
-Give an exceptional interactive experience to every part of your website that visitors touch. The [Gutenkit interaction module](https://wpgutenkit.com/modules/interactions/?utm_source=org&utm_medium=readme) allows the implementation of various interaction effects such as transformation, scrolling, rotation, changing opacity, and showing, hiding, or toggling elements in a "zero-code" way.
+#### More Advanced Gutenberg Blocks (Pro)
 
+* **New blocks:** Event Calendar (your posts, The Events Calendar or Google Calendar), Login Form, Registration Form, Content Ticker, Image Morphing, Stacked Cards and Woo Product Images.
+* **Blog posts and navigation:** Table of Contents, Breadcrumb, [Reading Progress Bar](https://wpgutenkit.com/doc/gutenkit-reading-progress-bar-block/?utm_source=org&utm_medium=readme), Advanced Search, Featured Image, Post Title, Post Info, Post Excerpt and Post Content.
+* **Galleries and images:** [Advanced Masonry](https://wpgutenkit.com/doc/gutenkit-advanced-masonry/?utm_source=org&utm_medium=readme) with filters, Image Hover Effect, Hotspot, Client Logo, Flip Box and Lottie.
+* **Social and contact:** Instagram Feed, Facebook Feed, WhatsApp chat, Google Map and Rating.
+* **Content:** [Timeline](https://wpgutenkit.com/blocks/timeline/?utm_source=org&utm_medium=readme), Price Menu, Chart, Modal Popup, Advanced Toggle, Unfold, Stylish List, Creative Button and Fancy Animated Text.
 
-## Advanced Gutenberg Addon Block for Your Site
+### WooCommerce Blocks for Gutenberg
 
-In addition to the core features of a Gutenberg page builder, GutenKit offers a suite of advanced blocks to enhance your website’s functionality and visual appeal.
+Use free blocks such as Pricing Table, Countdown Timer and Testimonial to build sales pages for your store. With Pro, the Woo Product Images block shows product photos as a carousel with thumbnails, a grid or a masonry gallery, with lightbox, zoom and a sale badge.
 
-🔷 [Icon Box:](https://wpgutenkit.com/blocks/icon-box/?utm_source=org&utm_medium=readme) Add an icon from the vast icon library without slowing down your site. GutenKit only loads the specific icons you choose.
+### Who Is GutenKit For?
 
-🔷 [Image Box](https://wpgutenkit.com/blocks/image-box/?utm_source=org&utm_medium=readme): displays images in a beautifully designed box. Crop, resize, and style them to fit seamlessly within your design.
+* **Beginners** who want a no-code WordPress website builder based on Gutenberg
+* **Bloggers and publishers** who need post grids, tabs and tidy article layouts
+* **Small businesses** that need a landing page, pricing page or full site
+* **Agencies and freelancers** who want ready patterns and consistent styling
+* **Store owners** who want better sales pages
+* **Developers** who prefer native blocks and want to style them faster
 
-🔷 [Dual Button](https://wpgutenkit.com/blocks/dual-button/?utm_source=org&utm_medium=readme): GutenKit WordPress Block editor Plugin offers an intuitive way to integrate paired buttons with personalized styles into your content.
+### Docs and Support
 
-🔷 [Pricing Table](https://wpgutenkit.com/blocks/pricing-table/?utm_source=org&utm_medium=readme): Create crystal-clear pricing tables that convert, and highlight key features, pricing structures, calls to action, etc.
+* [Get started with GutenKit](https://wpgutenkit.com/doc/getting-started-with-gutenkit/?utm_source=org&utm_medium=readme)
+* [Build a header and footer with Gutenberg](https://wpgutenkit.com/doc/header-footer-with-gutenberg/?utm_source=org&utm_medium=readme)
+* [Activate GutenKit Pro](https://wpgutenkit.com/doc/purchase-activate-gutenkit-pro/?utm_source=org&utm_medium=readme)
+* [Open a support ticket](https://wpmet.com/support-ticket-form/?utm_source=org&utm_medium=readme)
+* [Leave a review](https://wordpress.org/support/plugin/gutenkit-blocks-addon/reviews/) if GutenKit helps you
 
-🔷 [Image Comparison](https://wpgutenkit.com/blocks/image-comparison/?utm_source=org&utm_medium=readme): Highlighting transformations or any scenario where visual impact matters. This drag-and-drop WordPress block slides smoothly between the before-and-after comparison of an image.
+### More Plugins From Wpmet
 
-🔷[Countdown Timer](https://wpgutenkit.com/blocks/countdown-timer/?utm_source=org&utm_medium=readme): Create visually appealing and highly customizable Countdown Timers within the WordPress Gutenberg editor and add a sense of urgency to promotions.
-
-🔷 [Timeline Block](http://wpgutenkit.com/blocks/timeline/?utm_source=org&utm_medium=readme): Create captivating, chronological timelines to showcase history, project roadmaps, or step-by-step processes.
- 
-🔷 [Testimonial Block](https://wpgutenkit.com/blocks/testimonial/?utm_source=org&utm_medium=readme): Build trust and credibility by showcasing customer reviews and social proof with beautifully styled cards and sliders.
-
-🔷 [Team Block](https://wpgutenkit.com/blocks/team/?utm_source=org&utm_medium=readme): Display team member profiles, complete with photos, biographies, and social links, in elegant grid layouts.
-
-### 🔷 Gutenberg Gallery Blocks
-
-Increase the visual appeal of your website using this Gutenberg Gallery plugin, which includes an intuitive grid and masonry-style image and video galleries. Displays visual content in versatile & dynamic layouts for optimal visitor engagement.
-
-##  Who Gains from Gutenberg Addon?
-
-Here are the highlights of the diverse audience segments and professionals who can utilize GutenKit’s Gutenberg addons potential to achieve their goals and enhance their digital experiences.
-
-###  ➡️ Website owners, bloggers, and small business owners
-
-GutenKit is a perfect solution with powerful blocks for creating captivating, responsive content and building a professional online presence, no coding required.
-
-###  ➡️ Content Creators
-
-GutenKit helps content creators enhance visual appeal with top WordPress blocks and flexible design, making content more engaging & shareable.
-
-###  ➡️ Marketers and SEO Professionals
-
-Marketers and SEO professionals can use GutenKit to build user-friendly pages that boost engagement, SEO, traffic, and conversions.
-
-###  ➡️ Web Designers and Developers
-
-GutenKit saves time and simplifies workflows for website designers and developers with its intuitive drag-and-drop tools and rich design library.
-
-###  ➡️ E-commerce Website Owners
-
-GutenKit helps e-commerce owners enhance product listings with responsive design, pricing tables, and icons for a better shopping experience.
-
-###  ➡️ Freelancers & Digital Agencies
-
-Digital agencies and freelancers can deliver fast, professional websites using GutenKit’s templates and no-code modules, impressing clients without needing advanced coding skills.
-
-###  ➡️ Anyone Seeking a User-Friendly Solution
-
-GutenKit Gutenberg plugin is designed for everyone - ensuring individuals with varying technical backgrounds can create visually stunning websites with ease 
-
-###  ☂️ OUR OTHER PLUGINS
-
-Check out our other plugins:
-
-**[ElementsKit](https://wpmet.com/plugin/elementskit/)** – All-in-one Addons for Elementor.
-
-**[ShopEngine](https://wpmet.com/plugin/shopengine/)** – Complete Elementor WooCommerce builder.
-
-**[MetForm](https://wpmet.com/plugin/metform/)** – The most flexible and easy-to-use form builder.
-
-**[GetGenie Ai](https://getgenie.ai/)** – An advanced Ai assistant for SEO-friendly content.
-
-**[WP Social](https://wpmet.com/plugin/wp-social/) –** Promote your social media presence with WP social.
-
-**[EmailKit](https://wordpress.org/plugins/emailkit/)** – Effortless way to change your email-building experience.
-
-**[FundEngine](https://wpmet.com/plugin/crowdfunding/)** – The perfect plugin to create a WordPress crowdfunding and donation site.
-
-**[Wp Ultimate Review](https://wpmet.com/plugin/wp-ultimate-review/)** – Manage customer reviews with Wp Ultimate Review plugin.
-
-[**PopupKit**](https://wordpress.org/plugins/popup-builder-block/) – WordPress Gutenberg popup plugin to build exceptional popup for diverse needs within the WordPress block editor.
-
-[**TableKit**](https://wordpress.org/plugins/table-builder-block/) – Make fully-customizable multipurpose table & generate data table within Gutenberg block editor.
-
-[**Genie Image**](https://wordpress.org/plugins/genie-image-ai/) – Generate images directly on your WordPress website with the magic of AI.
-
-Visit [Wpmet](https://wpmet.com/) to learn more about how to get the best of WordPress with [Tutorial, Tips & Tricks](https://wpmet.com/blog)!
+* [PopupKit](https://wordpress.org/plugins/popup-builder-block/): Popup builder for the block editor
+* [TableKit](https://wordpress.org/plugins/table-builder-block/): Table builder for the block editor
+* [ElementsKit](https://wpmet.com/plugin/elementskit/): All-in-one addons for Elementor
+* [ShopEngine](https://wpmet.com/plugin/shopengine/): WooCommerce store builder
+* [MetForm](https://wpmet.com/plugin/metform/): Drag and drop form builder
+* [GetGenie AI](https://getgenie.ai/): AI assistant for SEO content
+* [EmailKit](https://wordpress.org/plugins/emailkit/): Email customizer
+* [WP Social](https://wpmet.com/plugin/wp-social/): Social login, share and counter
+* [WP Ultimate Review](https://wpmet.com/plugin/wp-ultimate-review/): Customer review manager
+* [FundEngine](https://wpmet.com/plugin/crowdfunding/): Crowdfunding and donations
+* [Genie Image](https://wordpress.org/plugins/genie-image-ai/): AI image generator
 
 == External services ==
-3rd-party services:
-* Mailchimp – add subscribers. [Terms](https://mailchimp.com/legal/terms/) | [Privacy](https://www.intuit.com/privacy/statement/)
-* Google Fonts – load typography fonts. [Terms](https://developers.google.com/terms) | [Privacy](https://policies.google.com/privacy)
-* GutenKit (Wpmet) – templates, newsletter, feedback, changelog, notices. [Terms](https://wpmet.com/terms-of-service) | [Privacy](https://wpmet.com/privacy-policy)
 
+GutenKit connects to these services only for the features described below.
+
+* **Mailchimp:** Used when you add your API key and use the Mailchimp block. It loads your audience lists and sends the details a visitor submits in the form. [Terms](https://mailchimp.com/legal/terms/) | [Privacy](https://www.intuit.com/privacy/statement/)
+* **Google Fonts:** Loads the fonts you choose in typography settings. Turn on "Load Google Fonts locally" to serve them from your own site. [Terms](https://developers.google.com/terms) | [Privacy](https://policies.google.com/privacy)
+* **YouTube and Vimeo:** Load the player when you add one of their videos with the Video block. YouTube: [Terms](https://www.youtube.com/t/terms) | [Privacy](https://policies.google.com/privacy). Vimeo: [Terms](https://vimeo.com/terms) | [Privacy](https://vimeo.com/privacy)
+* **GutenKit and Wpmet:** Load the template library and changelog. Your email is sent if you subscribe to the newsletter. If you submit the deactivation form, it sends your answer, newsletter email if you gave one, site URL, WordPress and PHP versions, and active blocks and modules. Dashboard news and banners load only if you allow them. [Terms](https://wpmet.com/terms-of-service) | [Privacy](https://wpmet.com/privacy-policy)
+
+== Installation ==
+
+GutenKit works with the block editor that is already built into WordPress. You do not need the separate Gutenberg plugin.
+
+**Install from your dashboard**
+
+1. Go to Plugins > Add New in your WordPress dashboard.
+2. Search for "GutenKit".
+3. Click Install Now, then Activate.
+
+**Install from a zip file**
+
+1. Download the plugin from WordPress.org.
+2. Go to Plugins > Add New > Upload Plugin and choose the zip file.
+3. Click Install Now, then Activate.
+
+**Build your first page**
+
+1. Open the GutenKit menu and turn the blocks and modules you need on or off.
+2. Create or edit a page in the block editor.
+3. Click the + button and search for "GutenKit", or open the Template Library to import a ready design.
+
+== Frequently Asked Questions ==
+
+= What is GutenKit? =
+
+GutenKit is a Gutenberg blocks plugin and page builder for WordPress. It adds containers, content blocks, menus, post blocks, patterns and templates to the WordPress block editor, so you can design complete pages without code. The free version includes 35 blocks and 400+ templates and patterns.
+
+= Is GutenKit free? =
+
+Yes. The free plugin includes 35 blocks, seven modules and 400+ templates and patterns. GutenKit Pro is a paid add-on with 38 more blocks, 19 more modules and the full template library. You can build and publish pages with the free version alone.
+
+= What is the difference between GutenKit Free and Pro? =
+
+Free covers layout, headings, tabs, accordions, menus, post grids, pricing tables, testimonials, breakpoints and entrance animation. Pro adds the mega menu, query loop builder, dynamic content, display conditions, parallax, interactions, login and registration forms, event calendar and social feeds. [Compare both versions](https://wpgutenkit.com/pricing/?utm_source=org&utm_medium=readme).
+
+= Is GutenKit a page builder or a Gutenberg block plugin? =
+
+It is both. GutenKit adds blocks to the WordPress block editor and gives you page builder controls such as flexible containers, drag to resize, responsive settings and a template library. You keep working in the native editor, so there is no second interface to learn.
+
+= Can beginners use GutenKit without coding skills? =
+
+Yes. You add blocks, then change the text, colors, spacing and layout from the sidebar. Beginners can import a ready template and replace the content. Developers can save reusable styles with the Class Manager and add Custom CSS with Pro.
+
+= Does GutenKit work with my WordPress theme? =
+
+GutenKit works with block themes and classic themes that follow WordPress standards. With a block theme, you can also use the blocks in the Site Editor to build headers, footers and templates. With a classic theme, use them in your posts and pages.
+
+= Does GutenKit support Full Site Editing (FSE)? =
+
+Yes. You can use GutenKit blocks and patterns in the WordPress Site Editor with any block theme. Build your header with the Nav Menu block, add an Offcanvas menu for mobile, design the footer with containers, and reuse them across your whole website.
+
+= How do I create a mega menu in Gutenberg? =
+
+Add the Nav Menu block to your header, select a menu item and add the Mega Menu block to it. Then place any blocks you want inside the dropdown and set its width and position. The Nav Menu block is free. The Mega Menu block needs GutenKit Pro.
+
+= How do I build a landing page with Gutenberg blocks? =
+
+Create a new page, open the Template Library and import a landing page design. You can also build one from scratch with Container, Heading, Icon Box, Pricing Table, Testimonial, FAQ and Countdown Timer blocks. All of these blocks are free. Check each device size before you publish.
+
+= Is GutenKit responsive on mobile and tablet? =
+
+Yes. GutenKit blocks have separate settings for different screen sizes. The free Breakpoints module covers mobile, mobile landscape, tablet, tablet landscape, laptop and wide screens, and you can change their widths. You can also hide a GutenKit block on selected devices with the Visibility module.
+
+= Will GutenKit slow down my website? =
+
+GutenKit is built to stay light. It loads the CSS and JavaScript of the blocks used on a page, adds icons as inline SVG and does not need jQuery. It also lazy loads images in its blocks. Your hosting, theme, images and other plugins still affect your final speed.
+
+= Can I use GutenKit with Elementor on the same site? =
+
+Yes. You can keep your Elementor pages as they are and build new pages with GutenKit in the block editor. Each page uses one editor at a time. GutenKit does not convert Elementor pages automatically, so rebuild a page with blocks if you want to move it to Gutenberg.
+
+= Does GutenKit have WooCommerce blocks? =
+
+Yes. You can use the free blocks to build sales pages and landing pages for a WooCommerce store. GutenKit Pro also has a Woo Product Images block that shows product photos in a carousel, grid or masonry gallery with lightbox and zoom.
+
+= Does GutenKit work with Advanced Custom Fields (ACF) and custom post types? =
+
+Yes. The free Post Tab block supports custom post types. With Pro, the Query Loop Builder lists any public post type, and the Dynamic Content module shows ACF fields and custom fields inside your blocks.
+
+= Can I use GutenKit in other languages and RTL sites? =
+
+Yes. The plugin is translation ready, and its blocks include styles for right-to-left languages such as Arabic and Hebrew. You can read the [RTL support guide](https://wpgutenkit.com/doc/gutenkit-rtl-support/?utm_source=org&utm_medium=readme) for setup details.
+
+= How do I add a sticky header or a table of contents in Gutenberg? =
+
+Both need GutenKit Pro. For a sticky header, select your header container and turn on the Sticky module so it stays in view on scroll. For a table of contents, add the Table of Contents block to your post. It lists your headings and can collapse sub-items and scroll smoothly.
+
+= Where can I get help? =
+
+Start with the [GutenKit documentation](https://wpgutenkit.com/doc/?utm_source=org&utm_medium=readme), which has a guide for most blocks and modules. For anything else, use the WordPress.org support forum or [open a support ticket](https://wpmet.com/support-ticket-form/?utm_source=org&utm_medium=readme).
+
+== Screenshots ==
+1. Draggable flexible container
+2. Animated Flip Box block (Pro)
+3. Image Accordion block
+4. Progress Bar block
+5. Team block
+6. Video block with embedded video
 
 == Changelog ==
+
+= GutenKit Blocks Addon 2.6.2 (2026-12-20) =
+* Added: SanitizeSvgIcon helper in src/global/helper, which reduces user-controlled icon markup to a safe SVG before it is inserted as HTML
+* Added: Background image option for the Advanced Tab block Body (Style > Body), with responsive position and size
+* Fixed: Stored XSS through the Video block popup close button icon (reported by Raphael P. Cigana)
+* Fixed: Stored CSS injection through the typography font family, in both the Google Fonts stylesheet and the block styles generated in the editor (reported by Raphael P. Cigana)
+* Fixed: Stored CSS injection through the block class used by the Hide on Desktop, Tablet and Mobile settings (reported by Raphael P. Cigana)
+* Improved: Block class and block ID are reduced to safe class and id characters before any block renders with them, including content saved before this release
+* Improved: Video block popup container class is reduced to safe class name characters
 
 = GutenKit Blocks Addon 2.6.1 (2026-12-09) =
 * Added: Add item button in the block toolbar of the Accordion, FAQ and Business Hours blocks
 * Added: Add Item After button in the block toolbar of Accordion, FAQ and Business Hours items, which inserts a new item right after the selected one
-* Added: GkitBlockAppender and GkitAddItemAfter editor components, shared by all blocks with repeated items
-* Fixed: Add before and Add after in the block options menu did nothing on Accordion, FAQ and Business Hours items; they now insert a new item
 * Fixed: Business Hours add item button was rendered outside the block in the editor
 * Fixed: Switching between Desktop, Tablet and Mobile in block responsive controls did not resize the editor canvas on WordPress 7.2 when the Breakpoints module was active
+* Fixed: Add before and Add after in the block options menu did nothing on Accordion, FAQ and Business Hours items; they now insert a new item
 * Fixed: Breakpoints device dropdown was missing from the editor top toolbar on WordPress 7.2, and the WordPress default device preview button showed alongside it
 * Fixed: On WordPress 7.2, the editor canvas was squeezed to WordPress's own tablet and mobile widths instead of the selected GutenKit breakpoint width
 * Improved: Accordion, FAQ and Business Hours blocks no longer reserve space for the add item button in the editor, so the editor layout matches the front end; a small round "+" button with a tooltip now shows below the items only while the block or one of its items is selected
@@ -505,8 +477,8 @@ Visit [Wpmet](https://wpmet.com/) to learn more about how to get the best of Wor
 * Improved: Added input fields for customizing the button label in the Blog Post block
 
 = GutenKit Blocks Addon 2.4.6 (2026-04-08) = 
-* Fixed: Border Color control — added support for Theme, Default, and Custom color palette in Advanced panel
-* Fixed: Video block Border Color control — Theme, Default, and Custom color options
+* Fixed: Border Color control - added support for Theme, Default, and Custom color palette in Advanced panel
+* Fixed: Video block Border Color control - Theme, Default, and Custom color options
 * Fixed: Heading block focus text background image size control issue
 * Fixed: Advanced Image block dynamic image support issue
 * Fixed: Social Icons block height control issue
@@ -525,52 +497,3 @@ Visit [Wpmet](https://wpmet.com/) to learn more about how to get the best of Wor
 * Improved: Optimized component and helpers scripts loading
 
 [View changelog for all versions.](https://wpgutenkit.com/changelog/)
-
-== Screenshots ==
-1. Dragable flexible container
-2. Animated Flip Box
-3. Attractive Image Accordion
-4. Progress bar block
-5. Team Block
-6. Embed Video with block
-
-== Installation ==
-
-**Prerequisite:** Must have Gutenberg Block Editor installed and enabled. For WordPress 5.0 or higher versions, Gutenberg is the default editor.
-
-**Installation Process 1:**
-
-1. Go to the WordPress Dashboard
-2. Navigate to Plugins > Add New
-3. Search for “GutenKit”
-4. Install and Activate the plugin.
-
-**OR**
-
-**Step 1:** Download the GutenKit WordPress block editor plugin.
-
-**Step 2:** Go to Plugin > Add New > Upload Plugin and upload the plugin file.
-
-**Step 3:** After successful installation, just click on the “Activate” button to activate GutenKit.
-
-**Step 4:** All Settings will be available in the GutenKit menu.
-
-== Frequently Asked Questions ==
-
-= Why do you need to use a page builder block along with Gutenberg? =
-A page builder block editor like GutenKit offers more rich features and flexibility, which you can't enjoy only using Gutenberg. [Read the article](https://wpmet.com/gutenberg-vs-page-builders/).
-
-= Is GutenKit responsive for all screens? =
-Yes, it is fully responsive for all devices and tested for cross-browser compatibility. Use Responsive Breakpoints settings to ensure seamless experience across all devices.
-
-= Who can benefit from GutenKit? =
-WordPress users who like to use Gutenberg will love all the advanced and cool blocks of the plugin.
-
-= Is GutenKit a Page Builder? =
-GutenKit is a free WordPress page builder extending Gutenberg’s editing capabilities. This addon for Gutenberg also has a premium version with exceptional design elements and Gutenberg-based pre-designed templates.
-
-= Can I build a landing page with GutenKit? =
-Yes, GutenKit offers everything you need to design stunning and content-rich landing pages for your Gutenberg websites.
-
-= Who can benefit from GutenKit? =
-To learn and use the GutenKit page builder follow [these resources](https://wpmet.com/doc/gutenkit/).

@@ -387,7 +387,9 @@ class FontLoadLocally
 			} );
 
 			// Build font family string
-			$font_param = str_replace( ' ', '+', $family );
+			// normalize_font_family() already limits the name to URL-safe characters; encoding it
+			// as well means the URL stays well formed whatever reaches this point.
+			$font_param = str_replace( '%20', '+', rawurlencode( $family ) );
 
 			if ( ! empty( $italic_weights ) ) {
 				$font_param .= ':ital,wght@' . implode( ';', $combined_weights );
@@ -421,6 +423,11 @@ class FontLoadLocally
 	 * it straight into `font-family`, and theme.json presets are stored the same way. Both the
 	 * Google Fonts API and the local font cache need the bare family name instead.
 	 *
+	 * The value comes from block attributes, which any user who can edit the post controls, and the
+	 * result is written into a stylesheet as part of a URL. So only a plain family name is accepted:
+	 * letters, digits, spaces, `.`, `_` and `-`, as every Google Fonts family uses. Anything else,
+	 * such as quotes, brackets, semicolons, braces, `&` or `%`, is refused rather than repaired.
+	 *
 	 * @param string $font_family Raw font-family value from a block attribute or theme.json.
 	 * @return string Family name, or '' when the value names nothing downloadable.
 	 */
@@ -434,6 +441,11 @@ class FontLoadLocally
 		$family = trim(explode(',', $font_family)[0]);
 		$family = trim($family, "\"'");
 		$family = trim(preg_replace('/\s+/', ' ', $family));
+
+		// preg_match() returns false on invalid UTF-8, which is refused along with everything else.
+		if (strlen($family) > 100 || 1 !== preg_match('/^[\p{L}\p{N}][\p{L}\p{N} ._-]*$/u', $family)) {
+			return '';
+		}
 
 		// Generic families, CSS-wide keywords and custom properties are never on Google Fonts.
 		$generic = [

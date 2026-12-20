@@ -20,6 +20,10 @@ class Blocks {
 	public function __construct() {
 		add_action( 'init', array( $this, 'register_blocks' ) );
 		add_action( 'block_categories_all', array( $this, 'register_block_categories' ), 10, 2 );
+		// Priority 1, ahead of every reader of these attributes: the css collector and
+		// visibility rules (render_block_data at 10), the wrapper below, render templates
+		// and the pro plugin's hooks.
+		add_filter( 'render_block_data', array( $this, 'sanitize_block_identifiers' ), 1 );
 		add_filter( 'render_block', array( $this, 'save_element' ), 10, 3 );
 		add_action( 'admin_enqueue_scripts', array( $this, 'admin_scripts' ) );
 		add_filter( 'block_type_metadata', array( $this, 'block_metadata' ), 10 );
@@ -144,6 +148,35 @@ class Blocks {
 				);
 			}
 		}
+	}
+
+	/**
+	 * Make a block's blockClass and blockID safe before anything renders with them.
+	 *
+	 * Both are stored in post content and are written into CSS selectors, class and
+	 * id attributes and render templates, so a stored value such as
+	 * `x){}body{background:red}.y` must not reach any of them. Done once at render
+	 * time, so it also covers content saved before this check existed.
+	 *
+	 * @param array $parsed_block Parsed block data.
+	 * @return array
+	 */
+	public function sanitize_block_identifiers( $parsed_block ) {
+		if ( empty( $parsed_block['attrs'] ) || ! Utils::is_gutenkit_block_name( isset( $parsed_block['blockName'] ) ? $parsed_block['blockName'] : '' ) ) {
+			return $parsed_block;
+		}
+
+		// blockClass can legitimately hold several classes (`gkit-block-<uuid> active`);
+		// blockID is always a single token.
+		if ( isset( $parsed_block['attrs']['blockClass'] ) ) {
+			$parsed_block['attrs']['blockClass'] = Utils::sanitize_block_class( $parsed_block['attrs']['blockClass'] );
+		}
+
+		if ( isset( $parsed_block['attrs']['blockID'] ) ) {
+			$parsed_block['attrs']['blockID'] = Utils::sanitize_block_identifier( $parsed_block['attrs']['blockID'] );
+		}
+
+		return $parsed_block;
 	}
 
 	public function save_element( $block_content, $parsed_block, $instance ) {

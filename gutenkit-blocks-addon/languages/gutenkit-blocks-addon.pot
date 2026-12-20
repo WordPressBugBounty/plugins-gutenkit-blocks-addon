@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-3.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: GutenKit Blocks 2.6.1\n"
+"Project-Id-Version: GutenKit Blocks 2.6.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/gutenkit-blocks-addon\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-09T12:55:41+00:00\n"
+"POT-Creation-Date: 2026-12-20T10:27:06+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: gutenkit-blocks-addon\n"
@@ -219,7 +219,7 @@ msgstr ""
 msgid "Update GutenKit Pro"
 msgstr ""
 
-#: includes/Config/Blocks.php:106
+#: includes/Config/Blocks.php:110
 #: build/admin/dashboard/index.js:3
 #: src/dashboard/components/Footer.js:7
 msgid "GutenKit"
@@ -9191,53 +9191,53 @@ msgstr ""
 
 #: build/admin/onboard/index.js:1
 #: build/template-library/template-library.js:3
-#: src/onboard/components/Pagination.js:75
+#: src/onboard/components/Pagination.js:76
 #: src/template-library/components/template/SinglePage.js:165
 msgid "Back"
 msgstr ""
 
 #: build/admin/onboard/index.js:1
-#: src/onboard/components/Pagination.js:82
-#: src/onboard/components/Pagination.js:88
-#: src/onboard/components/Pagination.js:128
-#: src/onboard/components/Pagination.js:131
+#: src/onboard/components/Pagination.js:83
+#: src/onboard/components/Pagination.js:89
+#: src/onboard/components/Pagination.js:129
+#: src/onboard/components/Pagination.js:132
 msgid "Continue"
 msgstr ""
 
 #: build/admin/onboard/index.js:1
-#: src/onboard/components/Pagination.js:88
+#: src/onboard/components/Pagination.js:89
 msgid "Skip & Continue"
 msgstr ""
 
 #: build/admin/onboard/index.js:1
-#: src/onboard/components/Pagination.js:93
+#: src/onboard/components/Pagination.js:94
 msgid "Unlock All & Continue"
 msgstr ""
 
 #: build/admin/onboard/index.js:1
-#: src/onboard/components/Pagination.js:95
+#: src/onboard/components/Pagination.js:96
 msgid "Installs and activates all listed plugins that aren't already active on your site. Existing active plugins remain unchanged."
 msgstr ""
 
 #: build/admin/onboard/index.js:1
 #: build/gutenkit/components.js:1
 #: src/gkit-components/components/container-placeholder/index.js:20
-#: src/onboard/components/Pagination.js:104
+#: src/onboard/components/Pagination.js:105
 msgid "Skip"
 msgstr ""
 
 #: build/admin/onboard/index.js:1
-#: src/onboard/components/Pagination.js:107
+#: src/onboard/components/Pagination.js:108
 msgid "Agree & Continue"
 msgstr ""
 
 #: build/admin/onboard/index.js:1
-#: src/onboard/components/Pagination.js:109
+#: src/onboard/components/Pagination.js:110
 msgid "Agree to share the diagnostic data and plugin usage details."
 msgstr ""
 
 #: build/admin/onboard/index.js:1
-#: src/onboard/components/Pagination.js:126
+#: src/onboard/components/Pagination.js:127
 msgid "Explore PRO"
 msgstr ""
 

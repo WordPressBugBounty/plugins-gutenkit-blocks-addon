@@ -33,6 +33,13 @@ class Visibility {
 		$attributes = $block['attrs'];
 		$module_css = [];
 
+		// The class is printed into a selector. Blocks::sanitize_block_identifiers() has
+		// normally cleaned it already; checking here as well keeps this rule safe on its own.
+		$block_class = Utils::sanitize_block_class( isset( $attributes['blockClass'] ) ? $attributes['blockClass'] : '' );
+		if ( '' === $block_class ) {
+			return $block;
+		}
+
 		$hide_devices = [
 			'desktop' => 'commonBlockHideDesktop',
 			'tablet' => 'commonBlockHideTablet',
@@ -44,7 +51,7 @@ class Visibility {
 		];
 		foreach ($hide_devices as $device => $key) {
 			if (!empty($attributes[$key])) {
-				$module_css[$device] = ".gutenkit-frontend :where(.{$block['attrs']['blockClass']}) { display: none; }";
+				$module_css[$device] = ".gutenkit-frontend :where(.{$block_class}) { display: none; }";
 			}
 		}
 
